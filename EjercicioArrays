@@ -5,7 +5,9 @@ import java.util.Scanner;
 
 /**
  *
- * @author alumno
+ * @author Jkur
+ * @version 1.0
+ * @see String
  */
 public class EjerArrays {
 
@@ -290,18 +292,46 @@ public class EjerArrays {
 
                 break;
             case 16:
-                int [][] tablero = new int[8][8];
-                int cont1 = 1;
-                
-                for (int i = 0; i < tablero.length; i++) {
-                    for (int j = 0; j < tablero.length; j++) {
-                        tablero[i][j] = cont1;
-                        cont1++;
+
+                int[][] tablero = new int[8][8];
+
+                for (int i = 0; i < 8; i++) {
+                    for (int j = 0; j < 8; j++) {
+                        // Si (i+j) es par, el resto (%) es 0 (Blanco)
+                        // Si (i+j) es impar, el resto (%) es 1 (Negro)
+                        tablero[i][j] = (i + j) % 2;
                     }
                 }
-                
+
+                System.out.println("--- Tablero de Ajedrez ---");
+                for (int i = 0;
+                        i < 8; i++) {
+                    for (int j = 0; j < 8; j++) {
+                        System.out.print(tablero[i][j] + " ");
+                    }
+                    System.out.println();
+                }
                 break;
             case 17:
+
+                int[][] tablero1 = new int[8][8];
+
+                for (int i = 0; i < 8; i++) {
+                    for (int j = 0; j < 8; j++) {
+                        // Si (i+j) es par, el resto (%) es 0 (Blanco)
+                        // Si (i+j) es impar, el resto (%) es 1 (Negro)
+                        tablero1[i][j] = (i + j) % 2;
+                    }
+                }
+
+                System.out.println("--- Tablero de Ajedrez ---");
+                for (int i = 0;
+                        i < 8; i++) {
+                    for (int j = 0; j < 8; j++) {
+                        System.out.print(tablero1[i][j] + " ");
+                    }
+                    System.out.println();
+                }
                 break;
             case 18:
                 break;
