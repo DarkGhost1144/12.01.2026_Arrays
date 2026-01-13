@@ -202,14 +202,104 @@ public class EjerArrays {
                 System.out.println("Numero mayor de todos es: " + mayor);
                 break;
             case 12:
+                final int MAX_ARRAY_EJE12 = 10;
+                int[] n3 = new int[MAX_ARRAY_EJE12];
+
+                for (int i = 0; i < n3.length; i++) {
+                    System.out.print("Dime el numero " + (i + 1) + ": ");
+                    n3[i] = sc.nextInt();
+                }
+                System.out.println("Numeros del array: " + Arrays.toString(n3));
+
+                System.out.println("Valores en el orden inverso: ");
+                for (int i = 9; i >= 0; i--) {
+                    System.out.println("Numero " + (i + 1) + ": " + n3[i]);
+                }
+
                 break;
             case 13:
+                final int MAX_ARRAY_EJE13 = 10;
+                int[] n4 = new int[MAX_ARRAY_EJE13];
+
+                for (int i = 0; i < n4.length; i++) {
+                    System.out.print("Dime el numero " + (i + 1) + ": ");
+                    n4[i] = sc.nextInt();
+                }
+
+                System.out.print("Dime el numero que estas buscando: ");
+                int numBusca = sc.nextInt();
+
+                Arrays.sort(n4);
+
+                int[] ordenada = n4;
+
+                System.out.println("Array ordenado: " + Arrays.toString(ordenada));
+
+                int result = Arrays.binarySearch(n4, numBusca);
+
+                if (result >= 0) {
+                    System.out.println("El numero esta en: " + result);
+                } else {
+                    System.out.println("Elemento no encontrado");
+                }
+
                 break;
             case 14:
+                final int MAX_ARRAY_EJE14 = 6;
+                int[] apuesta = new int[MAX_ARRAY_EJE14];
+                int[] apuestaGanadora = {1, 5, 9, 2, 9, 9};
+
+                for (int i = 0; i < apuesta.length; i++) {
+                    System.out.print("Dime el nuemero de la primitiva: " + (i + 1) + ": ");
+                    apuesta[i] = sc.nextInt();
+
+                    if (apuesta[i] < 1 && apuesta[i] > 50) {
+                        System.out.println("Numero no valido, vuelve a intentar ");
+                    }
+                }
+
+                int aciertos = 0;
+
+                for (int i = 0; i < apuesta.length; i++) {
+                    for (int j = 0; j < apuestaGanadora.length; j++) {
+                        if (apuesta[i] == apuestaGanadora[j]) {
+                            aciertos++;
+                            break;
+                        }
+                    }
+                }
+                System.out.println("Numeros acertados: " + aciertos);
+                System.out.println("Primitiva ganadora: " + Arrays.toString(apuestaGanadora));
                 break;
             case 15:
+                int[][] m1 = new int[10][10];
+                int cont = 1;
+
+                for (int i = 0; i < m1.length; i++) {
+                    for (int j = 0; j < m1.length; j++) {
+                        m1[i][j] = cont;
+                        cont++;
+                    }
+                }
+                for (int i = 0; i < m1.length; i++) {
+                    for (int j = 0; j < m1[i].length; j++) {
+                        System.out.print("[" + m1[i][j] + "]");
+                    }
+                    System.out.println("");
+                }
+
                 break;
             case 16:
+                int [][] tablero = new int[8][8];
+                int cont1 = 1;
+                
+                for (int i = 0; i < tablero.length; i++) {
+                    for (int j = 0; j < tablero.length; j++) {
+                        tablero[i][j] = cont1;
+                        cont1++;
+                    }
+                }
+                
                 break;
             case 17:
                 break;
